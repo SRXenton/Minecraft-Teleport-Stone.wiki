@@ -23,7 +23,7 @@ The "Edit Teleport Stone" item allows you to change the name and delete the ston
 The last Item "Change Spawnpoint", allows you to change the spawn point of the Teleport Stones.<br>
 <br>
 <br>
-# Installation:<br>
+# Installation<br>
 <br>
 Install Path:<br>
 * Minecraft Local: .minecraft -> saves -> (World) -> datapacks<br>
@@ -62,7 +62,7 @@ If the brackets are red, than you have to enable the datapack - Command exsample
 This data pack make an auto initialization, by new install and update.<br>
 <br>
 <br>
-# Run:
+# Run
 <br>
 Normal Player:<br>
 - Right Click on the Teleport Stone, click on the Button from the stone, do you will ported, and then you spawn at this Stone<br>
@@ -86,7 +86,7 @@ Use the Items:<br>
 - - With this item allows you to change the spawn point of the Teleport Stones. To do this, go near a teleport stone (Max 10 blocks away) at the new position for the spawn point, and right click with this item in your hand. This will set the new position on your current position.<br>
 <br>
 <br>
-# Picturs:<br>
+# Picturs<br>
 After Place: <br>
 <img width="670" height="476" alt="image" src="https://github.com/user-attachments/assets/5692edba-4c72-4a54-921e-946148ef5723" /> <br>
 <br>
