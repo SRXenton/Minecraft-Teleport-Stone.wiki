@@ -84,15 +84,16 @@ Use the Items:
 - - With this item allows you to change the spawn point of the Teleport Stones. To do this, go near a teleport stone (Max 10 blocks away) at the new position for the spawn point, and right click with this item in your hand. This will set the new position on your current position.
 
 
-Picturs:
-After Place: 
-<img width="670" height="476" alt="image" src="https://github.com/user-attachments/assets/5692edba-4c72-4a54-921e-946148ef5723" />
+# Picturs:
+After Place: <br>
+<img width="670" height="476" alt="image" src="https://github.com/user-attachments/assets/5692edba-4c72-4a54-921e-946148ef5723" /> <br>
 
-Teleport Stones Overview (Picture is from BETA)
-<img width="374" height="233" alt="image" src="https://github.com/user-attachments/assets/782354a0-3d53-433a-af3d-6532207d693a" />
+Teleport Stones Overview (Picture is from BETA) <br>
+<img width="374" height="233" alt="image" src="https://github.com/user-attachments/assets/782354a0-3d53-433a-af3d-6532207d693a" /> <br>
 
-The 3 Adminitems:
-<img width="149" height="72" alt="image" src="https://github.com/user-attachments/assets/7239ef78-32f9-4f99-8b87-91035d08e56a" />
-<img width="607" height="127" alt="image" src="https://github.com/user-attachments/assets/93e3c088-d6dd-48fd-b98c-0dbb54231d65" />
+The 3 Adminitems: <br>
+<img width="149" height="72" alt="image" src="https://github.com/user-attachments/assets/7239ef78-32f9-4f99-8b87-91035d08e56a" /> <br>
+<img width="607" height="127" alt="image" src="https://github.com/user-attachments/assets/93e3c088-d6dd-48fd-b98c-0dbb54231d65" /> <br>
+ <br>
 
 
